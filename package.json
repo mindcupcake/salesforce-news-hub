@@ -1,0 +1,23 @@
+{
+  "name": "salesforce-news-hub",
+  "version": "1.0.0",
+  "description": "Real-time Salesforce news aggregation platform",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "preview": "open index.html"
+  },
+  "keywords": [
+    "salesforce",
+    "news",
+    "aggregator",
+    "rss",
+    "feed"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/salesforce-news-hub"
+  }
+}
